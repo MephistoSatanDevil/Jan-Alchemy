@@ -39,6 +39,10 @@ LANGUAGE ~English~
          ~english~
          ~alchemy/lang/english/setup.tra~
 
+LANGUAGE ~Schinese~
+         ~schinese~
+         ~alchemy/lang/schinese/setup.tra~
+
 LANGUAGE ~Deutsch (Uebersetzung von Jarl)~
          ~german~
          ~alchemy/lang/german/setup.tra~

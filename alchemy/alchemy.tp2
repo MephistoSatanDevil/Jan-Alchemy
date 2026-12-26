@@ -18,7 +18,7 @@ ALWAYS
 	 *    No exception, everything needs to be converted                                *
 	 * -------------------------------------------------------------------------------- */
 	ACTION_DEFINE_ARRAY alch_reload BEGIN setup END
-	ACTION_DEFINE_ARRAY alch_noconvert BEGIN END
+	ACTION_DEFINE_ARRAY alch_noconvert BEGIN install END
 	LAF HANDLE_CHARSETS
 		INT_VAR
 			infer_charsets = 1
@@ -39,10 +39,6 @@ LANGUAGE ~English~
          ~english~
          ~alchemy/lang/english/setup.tra~
 
-LANGUAGE ~Schinese~
-         ~schinese~
-         ~alchemy/lang/schinese/setup.tra~
-
 LANGUAGE ~Deutsch (Uebersetzung von Jarl)~
          ~german~
          ~alchemy/lang/german/setup.tra~
@@ -59,6 +55,10 @@ LANGUAGE ~Italiano (traduzione di ilot)~
          ~italian~
          ~alchemy/lang/italian/setup.tra~
 
+LANGUAGE ~Simplified Chinese~
+         ~schinese~
+		 ~alchemy/lang/schinese/install.tra~
+         ~alchemy/lang/schinese/setup.tra~
 
 /* =================== *
  *    Jan's Alchemy    *
